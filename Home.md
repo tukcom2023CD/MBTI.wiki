@@ -1,4 +1,3 @@
 Welcome to the MBTI wiki!
 
-VoiceOver
-https://namu.wiki/w/VoiceOver
+VoiceOver : https://namu.wiki/w/VoiceOver
